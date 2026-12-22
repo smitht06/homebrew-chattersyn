@@ -7,8 +7,8 @@
 # url/name/desc/homepage, depends_on arch before depends_on macos, app,
 # zap — quit before trash).
 cask "chattersyn" do
-  version "0.10.20"
-  sha256 "58d60e45004cdbca0114a0ce5f336161e301452c3a2f52651312a508639d17b5"
+  version "0.10.21"
+  sha256 "097d6c09a3f67e1ed4abf852c97a2d46aca0b362d6aa38c840b4e784bd5bda8a"
 
   url "https://github.com/smitht06/red-chattersyn/releases/download/v#{version}/chattersyn-#{version}-macos-arm64.dmg"
   name "ChatterSyn"
